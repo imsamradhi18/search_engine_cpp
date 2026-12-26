@@ -1,3 +1,6 @@
+<p align="center">
+  <img src="search-engine-banner.png" width="100%" alt="Search Engine in C++ Banner">
+</p>
 # Search Engine in C++
 
 A beginner-friendly search engine project built in C++ to understand core concepts of data structures, algorithms, and text processing.
